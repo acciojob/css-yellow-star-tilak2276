@@ -1,33 +1,17 @@
-/*  your css code here. If applicable */
 .star {
-  position: relative;
-  width: 0;
-  height: 0;
-  border-left: 100px solid transparent;
-  border-right: 100px solid transparent;
-  border-bottom: 70px solid yellow;
-}
-
-.star::before {
-  content: "";
-  position: absolute;
-  top: -45px;
-  left: -100px;
-  width: 0;
-  height: 0;
-  border-left: 100px solid transparent;
-  border-right: 100px solid transparent;
-  border-top: 70px solid yellow;
-}
-
-.star::after {
-  content: "";
-  position: absolute;
-  top: 20px;
-  left: -100px;
-  width: 0;
-  height: 0;
-  border-left: 100px solid transparent;
-  border-right: 100px solid transparent;
-  border-top: 70px solid yellow;
+  width: 200px;
+  height: 200px;
+  background: yellow;
+  clip-path: polygon(
+    50% 0%,
+    61% 35%,
+    98% 35%,
+    68% 57%,
+    79% 91%,
+    50% 70%,
+    21% 91%,
+    32% 57%,
+    2% 35%,
+    39% 35%
+  );
 }
