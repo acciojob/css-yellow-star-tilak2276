@@ -1,1 +1,33 @@
 /*  your css code here. If applicable */
+.star {
+  position: relative;
+  width: 0;
+  height: 0;
+  border-left: 100px solid transparent;
+  border-right: 100px solid transparent;
+  border-bottom: 70px solid yellow;
+}
+
+.star::before {
+  content: "";
+  position: absolute;
+  top: -45px;
+  left: -100px;
+  width: 0;
+  height: 0;
+  border-left: 100px solid transparent;
+  border-right: 100px solid transparent;
+  border-top: 70px solid yellow;
+}
+
+.star::after {
+  content: "";
+  position: absolute;
+  top: 20px;
+  left: -100px;
+  width: 0;
+  height: 0;
+  border-left: 100px solid transparent;
+  border-right: 100px solid transparent;
+  border-top: 70px solid yellow;
+}
